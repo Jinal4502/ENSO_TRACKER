@@ -1,18 +1,18 @@
 {
-  "fetched_utc": "2026-12-08T03:24:44.395030+00:00",
+  "fetched_utc": "2026-12-15T11:15:06.845897+00:00",
   "discussion": {
     "status": "El Ni\u00f1o Advisory",
-    "synopsis": "El Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).",
+    "synopsis": "A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
     "issued": ""
   },
   "latest_weekly": {
-    "date": "2026-12-02",
-    "nino12": 28.7,
+    "date": "2026-12-09",
+    "nino12": 29.0,
     "nino12_anom": 6.4,
-    "nino3": 30.0,
-    "nino3_anom": 4.9,
+    "nino3": 29.9,
+    "nino3_anom": 4.8,
     "nino34": 30.2,
-    "nino34_anom": 3.5,
+    "nino34_anom": 3.6,
     "nino4": 29.9,
     "nino4_anom": 1.4
   },
@@ -29,17 +29,6 @@
     "roni": 1.5
   },
   "weekly_history": [
-    {
-      "date": "2025-12-10",
-      "nino12": 22.3,
-      "nino12_anom": -0.3,
-      "nino3": 24.4,
-      "nino3_anom": -0.8,
-      "nino34": 25.9,
-      "nino34_anom": -0.7,
-      "nino4": 28.2,
-      "nino4_anom": -0.3
-    },
     {
       "date": "2025-12-17",
       "nino12": 22.4,
@@ -570,8 +559,8 @@
     },
     {
       "date": "2026-11-18",
-      "nino12": 27.5,
-      "nino12_anom": 5.7,
+      "nino12": 27.6,
+      "nino12_anom": 5.8,
       "nino3": 29.8,
       "nino3_anom": 4.7,
       "nino34": 30.1,
@@ -598,6 +587,17 @@
       "nino3_anom": 4.9,
       "nino34": 30.2,
       "nino34_anom": 3.5,
+      "nino4": 29.9,
+      "nino4_anom": 1.4
+    },
+    {
+      "date": "2026-12-09",
+      "nino12": 29.0,
+      "nino12_anom": 6.4,
+      "nino3": 29.9,
+      "nino3_anom": 4.8,
+      "nino34": 30.2,
+      "nino34_anom": 3.6,
       "nino4": 29.9,
       "nino4_anom": 1.4
     }
