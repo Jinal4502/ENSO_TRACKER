@@ -2416,5 +2416,36 @@
       "synopsis": "A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
       "issued": ""
     }
+  },
+  {
+    "fetched_utc": "2026-12-21T21:58:39.535446+00:00",
+    "latest_weekly": {
+      "date": "2026-12-16",
+      "nino12": 28.8,
+      "nino12_anom": 6.0,
+      "nino3": 30.1,
+      "nino3_anom": 4.9,
+      "nino34": 30.2,
+      "nino34_anom": 3.6,
+      "nino4": 29.9,
+      "nino4_anom": 1.4
+    },
+    "latest_oni": {
+      "year": 2026,
+      "season": "SON",
+      "sst": 29.44,
+      "oni": 2.73
+    },
+    "latest_roni": {
+      "year": 2026,
+      "month": 6,
+      "season": "Jun",
+      "roni": 1.5
+    },
+    "discussion": {
+      "status": "El Ni\u00f1o Advisory",
+      "synopsis": "A strong-to-very strong El Ni\u00f1o is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+      "issued": ""
+    }
   }
 ]
